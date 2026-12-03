@@ -12,6 +12,7 @@ O vídeo escolhido é [She & Him — I Thought I Saw Your Face Today](https://ww
 
 ## Hospedagem
 
-O destino é GitHub Pages no repositório `ricardomosi/2026now`. O QR code só aparece quando o site é aberto por uma URL pública HTTPS e aponta para a própria página. Ele permanece oculto na prévia local.
+O site está publicado no GitHub Pages em https://ricardomosi.github.io/2026now/ a partir do repositório `ricardomosi/2026now`. O QR code só aparece quando o site é aberto por uma URL pública HTTPS e aponta para a própria página. Ele permanece oculto na prévia local.
 
 As fotos em `assets/` são cópias otimizadas. Os arquivos originais continuam na pasta fornecida.
+
