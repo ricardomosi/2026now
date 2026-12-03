@@ -1,0 +1,7 @@
+node_modules/
+.reanimate/
+preview-*.png
+ref-*.png
+media-contact.jpg
+media-list.txt
+inspect-ref*.cjs
